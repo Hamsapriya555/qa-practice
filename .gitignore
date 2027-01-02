@@ -4,3 +4,9 @@ node_modules/
 playwright-report/
 test-results/
 .qodo/
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
