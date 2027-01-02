@@ -1,0 +1,25 @@
+{
+  "name": "qa-practice",
+  "version": "1.0.0",
+  "description": "QA Intern Pre-Joining Preparation",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hamsapriya555/qa-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hamsapriya555/qa-practice/issues"
+  },
+  "homepage": "https://github.com/Hamsapriya555/qa-practice#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
